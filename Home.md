@@ -2,7 +2,7 @@
 
 # Resume Matcher
 
-### AI Based Free & Open Source ATS, Resume Matcher to tailor your resume to a job description. Find the best keywords, and gain deep insights into your resume.
+AI Based Free & Open Source ATS, Resume Matcher to tailor your resume to a job description. Find the best keywords, and gain deep insights into your resume.
 
 </div>
 
@@ -26,8 +26,6 @@
 ## How does it work?
 
 </div>
-
-## How does it work?
 
 </div>
 
